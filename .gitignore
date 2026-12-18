@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Environment secrets (never commit API keys or DB passwords!)
+.env
+.env.local
+.env.*.local
+server/.env
+
+# Local JSON user registry data
+server/data/
+
+# Build outputs
+server/dist/
+mobile/dist/
+mobile/web-build/
+
+# Expo & native generated folders
+mobile/.expo/
+mobile/android/
+mobile/ios/
+
+# Signing keys & certificates
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# Logs & OS files
+npm-debug.log*
+yarn-debug.log*
+.DS_Store
+Thumbs.db
+.neon
